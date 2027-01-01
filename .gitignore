@@ -1,0 +1,53 @@
+# Dependencies (each OS installs its own native binaries, like @rolldown/binding-*)
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+*.local
+
+# OS-specific files (prevents Windows/macOS/Linux junk)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*~
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local AI model weights & caches (in case anyone downloads them locally to test)
+*.onnx
+*.gguf
+*.bin
+*.safetensors
+.cache/
+
+# Logs & debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / IDE settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Future React Native / Expo artifacts
+.expo/
+.expo-shared/
