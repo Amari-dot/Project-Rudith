@@ -3,13 +3,15 @@
 This is the official documentation for Project Rudith
 
 # Rough-Outline
-The plan for the implmentation is to make Client server architecture with downloadable offline model
+The plan for the implmentation is to make Voice to Speech AI that users can communicate offline with.
 
-Implement a simple REST API for the Frontend Client to make requests to the server
+We will need find/implement  a model that can capture voice quickly,
 
-Implement the model after finishing a base line for the REST API
+We will need to find/implement a model that can translate voice to text 
 
-Implement the Frontend of the Website and the Mobile last
+We will then feed that text input through a large learning language model to run
+
+We will then need a model to also buffer the output of the LLM.
 
 
 # Workflow
